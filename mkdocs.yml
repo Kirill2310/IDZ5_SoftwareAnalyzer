@@ -1,0 +1,16 @@
+site_name: Software Inventory Analyzer
+site_description: Анализ инвентаризации ПО в корпоративной сети
+theme:
+  name: material
+
+plugins:
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [.]
+
+nav:
+  - Главная: index.md
+  - Анализ данных: analyzer.md
+  - Генерация данных: data_generator.md
+  - Тестирование: tests.md
